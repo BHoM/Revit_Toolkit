@@ -1,6 +1,6 @@
 /*
  * This file is part of the Buildings and Habitats object Model (BHoM)
- * Copyright (c) 2015 - 2026, the respective contributors. All rights reserved.
+ * Copyright (c) 2015 - 2027, the respective contributors. All rights reserved.
  *
  * Each contributor holds copyright over their respective contributions.
  * The project versioning (Git) records all such contribution source information.
@@ -39,7 +39,6 @@ namespace BH.Revit.Engine.Core
         /****              Public methods               ****/
         /***************************************************/
 
-        [PreviousVersion("10.0", "BH.Revit.Engine.Core.Query.IsMatchingOutlineAndLayout(Autodesk.Revit.DB.Family, BH.oM.Geometry.Polyline, BH.oM.Spatial.Layouts.ExplicitLayout, System.Double, BH.oM.Adapters.Revit.Settings.RevitSettings)")]
         [Description("Checks whether a pile foundation family matches the pile-cap outline, pile layout and pile diameter.")]
         [Input("family", "Revit pile foundation family to compare.")]
         [Input("orientedOutline", "Oriented pile-cap outline.")]
@@ -118,3 +117,4 @@ namespace BH.Revit.Engine.Core
         /***************************************************/
     }
 }
+
